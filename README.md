@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Gagan Tirumareddy</h1>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=AI%2FML+Engineer+in+Progress;DSA+Problem+Solver;Web+Developer;ECE+Undergrad;Building+Every+Day&center=true&width=650&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=AI%2FML+Engineer+in+Progress;Embeeded+Systems;IOT;DSA+Problem+Solver;Web+Developer;ECE+Undergrad;Building+Every+Day&center=true&width=650&height=45">
 </h3>
 
 <p align="center">
@@ -35,7 +35,8 @@
 ---
 
 ## 🚀 About Me
-- 🎓 BTech ECE Student  
+- 🎓 BTech ECE Student
+- 🖥️ Embeeded Systems & IOT
 - 🧠 Focused on **AI/ML & DSA & JAVA**
 - 💻 Web Development 
 - 👨‍💻 Focused + discipline mindset  
